@@ -97,7 +97,7 @@ if is_2x2 == True:
         vector_2y1 = i2_hat_y * j1_hat_y
 
         vector_1x2 = j2_hat_x * i1_hat_x 
-        vector_1y2 = j2_hat_x* i1_hat_y
+        vector_1y2 = j2_hat_x * i1_hat_y
         vector_2x2 = j2_hat_y * j1_hat_x
         vector_2y2 = j2_hat_y * j1_hat_y
 
